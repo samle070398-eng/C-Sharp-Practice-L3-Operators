@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\bin\Debug\net8.0\Operators_Q1_Operators.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\bin\Debug\net8.0\Operators_Q1_Operators.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\bin\Debug\net8.0\Operators_Q1_Operators.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\bin\Debug\net8.0\Operators_Q1_Operators.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\bin\Debug\net8.0\Operators_Q1_Operators.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\refint\Operators_Q1_Operators.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\Operators_Q1_Operators.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 3\Operators_Q1_Operators\Operators_Q1_Operators\obj\Debug\net8.0\ref\Operators_Q1_Operators.dll
